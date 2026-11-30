@@ -15,8 +15,8 @@
     {
       title: tr('Nhiệm vụ 1 · Chuyến tàu đầu tiên', 'Mission 1 · The first train'),
       story: tr(
-        'Bạn vừa đến Belle-Rive để tham gia tuần giao lưu văn hóa. Zoé, một tình nguyện viên địa phương, đang chuẩn bị Fête des Voisins (lễ hội hàng xóm). Hãy đọc tin nhắn để tìm điểm hẹn, rồi viết thư trả lời Zoé bằng tiếng Pháp.',
-        'You have arrived in Belle-Rive for a week-long cultural exchange. Zoé, a local volunteer, is preparing the Fête des Voisins (the Neighbours’ Festival). Read her message to find the meeting details, then reply to Zoé in French.'
+        'Bạn vừa đến Belle-Rive để tham gia tuần giao lưu văn hóa. Zoé, một tình nguyện viên địa phương, đang chuẩn bị Fête des Voisins (lễ hội hàng xóm). Hãy đọc tin nhắn để tìm điểm hẹn và giờ bắt đầu lễ hội.',
+        'You have arrived in Belle-Rive for a week-long cultural exchange. Zoé, a local volunteer, is preparing the Fête des Voisins (the Neighbours’ Festival). Read her message to find the meeting place and festival start time.'
       ),
       readingTitle: tr('Thư chào mừng và thông báo nhà ga', 'A welcome message and a station notice'),
       readingIntro: tr('Đọc hai văn bản ngắn bằng tiếng Pháp. Hãy chú ý ai viết, giờ đến và điểm hẹn.', 'Read two short texts in French. Notice who wrote them, the arrival time, and the meeting place.'),
@@ -50,7 +50,7 @@
       ],
       writing: {
         title: tr('Trả lời tin nhắn của Zoé', 'Reply to Zoé’s message'),
-        prompt: tr('Viết khoảng 25–40 từ. Hãy chào Zoé, xác nhận ngày và giờ tàu đến, hỏi bạn cần mang gì đến lễ hội, rồi kết thư.', 'Write about 25–40 words. Greet Zoé, confirm your train’s arrival date and time, ask what you should bring to the festival, and sign off.'),
+        prompt: tr('Viết khoảng 25–40 từ cho Zoé. Tàu của bạn đến thứ Bảy, ngày 20 tháng 6 lúc 14 giờ 20. Hãy chào Zoé, xác nhận giờ đến, hỏi bạn cần mang gì đến lễ hội, rồi kết thư.', 'Write about 25–40 words to Zoé. Your train arrives Saturday, 20 June at 14:20. Greet Zoé, confirm your arrival time, ask what you should bring to the festival, and sign off.'),
         requirements: [
           tr('Chào Zoé và xác nhận bạn sẽ đến.', 'Greet Zoé and confirm that you are coming.'),
           tr('Ghi ngày và giờ tàu đến.', 'Include your train’s arrival date and time.'),
@@ -74,7 +74,7 @@
     },
     {
       title: tr('Nhiệm vụ 2 · Lời mời đến khu phố', 'Mission 2 · An invitation to the neighbourhood'),
-      story: tr('Zoé nhờ bạn giúp mời hàng xóm đến Fête des Voisins. Đọc áp phích và tờ thông tin để biết mọi người sẽ gặp nhau ở đâu, khi nào và cần chuẩn bị gì.', 'Zoé asks you to help invite the neighbours to the Fête des Voisins. Read the poster and activity notice to find out where and when everyone will meet and what to bring.'),
+      story: tr('Zoé nhờ bạn tìm thông tin về Fête des Voisins. Đọc áp phích và tờ thông tin để biết mọi người sẽ gặp nhau ở đâu, khi nào và cần chuẩn bị gì.', 'Zoé asks you to find information about the Fête des Voisins. Read the poster and activity notice to find out where and when everyone will meet and what to bring.'),
       readingTitle: tr('Áp phích và chương trình hoạt động', 'A festival poster and activity notice'),
       readingIntro: tr('Tìm thông tin chính trên áp phích, sau đó đối chiếu với lịch hoạt động.', 'Find the key information on the poster, then check it against the activity schedule.'),
       sources: [
@@ -108,7 +108,7 @@
       ],
       writing: {
         title: tr('Mời một người bạn đến lễ hội', 'Invite a friend to the festival'),
-        prompt: tr('Viết khoảng 35–45 từ cho Camille. Mời bạn ấy đến Fête des Voisins, ghi ngày, giờ và địa điểm, nói mọi người sẽ làm gì, rồi nhắc mang một món ăn.', 'Write about 35–45 words to Camille. Invite them to the Fête des Voisins, include the date, time, and place, say what people will do, and remind them to bring a dish.'),
+        prompt: tr('Viết khoảng 35–45 từ cho Camille. Mời bạn ấy đến Fête des Voisins vào thứ Sáu, ngày 26 tháng 6 lúc 18 giờ trong sân trường. Mọi người sẽ nghe nhạc và cùng ăn; hãy nhắc Camille mang một món ăn.', 'Write about 35–45 words to Camille. Invite them to the Fête des Voisins on Friday, 26 June at 18:00 in the school courtyard. People will listen to music and share a meal; remind Camille to bring a dish.'),
         requirements: [
           tr('Nêu lời mời và người nhận.', 'Make the invitation clear and address your friend.'),
           tr('Ghi đủ ngày, giờ và địa điểm.', 'Include the date, time, and place.'),
@@ -132,7 +132,7 @@
     },
     {
       title: tr('Nhiệm vụ 3 · Phiên chợ thứ Bảy', 'Mission 3 · The Saturday market'),
-      story: tr('Phiên chợ là nơi mọi người mua thức ăn và gặp gỡ bạn bè. Zoé gửi thực đơn cùng giờ mở cửa. Hãy tìm giá cả, giờ và địa điểm để hẹn Camille đi chợ.', 'The market is where people buy food and meet friends. Zoé sends you a menu and opening hours. Find the prices, times, and location so you can arrange to meet Camille there.'),
+      story: tr('Phiên chợ là nơi mọi người mua thức ăn và gặp gỡ bạn bè. Zoé gửi thực đơn cùng giờ mở cửa. Hãy tìm giá cả, giờ và địa điểm trên các thông tin này.', 'The market is where people buy food and meet friends. Zoé sends you a menu and opening hours. Find the prices, times, and location in these notices.'),
       readingTitle: tr('Lịch chợ và thực đơn', 'Market hours and a menu'),
       readingIntro: tr('Đọc giờ mở cửa và tìm thông tin cụ thể trên thực đơn.', 'Read the opening hours and find specific details on the menu.'),
       sources: [
@@ -167,7 +167,7 @@
       ],
       writing: {
         title: tr('Hẹn gặp ở phiên chợ', 'Arrange to meet at the market'),
-        prompt: tr('Viết khoảng 40–50 từ cho Camille. Hẹn giờ và địa điểm gặp ở chợ, nói bạn muốn mua món gì và giá bao nhiêu, rồi hỏi Camille thích món nào.', 'Write about 40–50 words to Camille. Suggest a time and meeting place at the market, say what you want to buy and its price, then ask what Camille likes.'),
+        prompt: tr('Viết khoảng 40–50 từ cho Camille. Hẹn gặp lúc 10 giờ thứ Bảy ở quầy trái cây tại place du Marché. Bạn muốn mua táo, giá 0,50 € một quả, rồi ăn sandwich phô mai giá 3,50 €. Hỏi Camille thích món nào.', 'Write about 40–50 words to Camille. Suggest meeting at 10 on Saturday at the fruit stall in place du Marché. You want apples at €0.50 each, then a cheese sandwich for €3.50. Ask which Camille prefers.'),
         form: {
           title: tr('Phiếu đặt món', 'Order form'),
           prompt: tr('Điền phiếu bằng tiếng Pháp: khách hàng là Linh; đặt một sandwich phô mai và một chai nước; nhận lúc 11 giờ 30.', 'Complete the form in French: the customer is Linh; order one cheese sandwich and one bottle of water; collect the order at 11:30.'),
@@ -201,7 +201,7 @@
     },
     {
       title: tr('Nhiệm vụ 4 · Kế hoạch thay đổi', 'Mission 4 · A change of plans'),
-      story: tr('Trời mưa lớn và bữa tiệc ngoài sân không thể diễn ra như dự định. Đọc tin nhắn mới của Zoé để biết kế hoạch thay thế, sau đó trả lời lịch sự nếu bạn không đến được đúng giờ.', 'Heavy rain means the outdoor party cannot happen as planned. Read Zoé’s update to learn the new plan, then reply politely if you cannot arrive at the suggested time.'),
+      story: tr('Trời mưa lớn và bữa tiệc ngoài sân không thể diễn ra như dự định. Đọc tin nhắn mới của Zoé để tìm hiểu lý do và kế hoạch thay thế.', 'Heavy rain means the outdoor party cannot happen as planned. Read Zoé’s update to find out why and learn the new plan.'),
       readingTitle: tr('Tin nhắn về một sự cố nhỏ', 'A message about a small problem'),
       readingIntro: tr('Tìm lý do thay đổi, kế hoạch mới và việc Zoé cần bạn giúp.', 'Find the reason for the change, the new plan, and what Zoé needs you to do.'),
       sources: [
@@ -233,7 +233,7 @@
       ],
       writing: {
         title: tr('Xin lỗi và đề xuất một giờ khác', 'Apologize and suggest another time'),
-        prompt: tr('Bạn có hẹn gia đình vào Chủ Nhật buổi sáng. Viết khoảng 45–55 từ cho Zoé: xin lỗi, giải thích vì sao bạn không đến lúc 11 giờ, đề xuất đến lúc 14 giờ để giúp dọn bàn, và hỏi Zoé có đồng ý không.', 'You have a family appointment on Sunday morning. Write about 45–55 words to Zoé: apologize, explain why you cannot come at 11, suggest arriving at 2 p.m. to help set the tables, and ask if that works for her.'),
+        prompt: tr('Bạn có hẹn gia đình vào Chủ Nhật buổi sáng. Bữa tiệc chuyển sang Chủ Nhật, ngày 28 tháng 6 lúc 11 giờ tại salle des fêtes. Viết khoảng 45–55 từ cho Zoé: xin lỗi, giải thích vì sao bạn không đến lúc 11 giờ, đề xuất đến lúc 14 giờ để giúp dọn bàn, và hỏi Zoé có đồng ý không.', 'You have a family appointment on Sunday morning. The party has moved to Sunday, 28 June at 11:00 in the community hall. Write about 45–55 words to Zoé: apologize, explain why you cannot come at 11, suggest arriving at 2 p.m. to help set the tables, and ask if that works for her.'),
         requirements: [
           tr('Xin lỗi và giải thích ngắn gọn lý do.', 'Apologize and briefly explain why.'),
           tr('Đề xuất một giờ khác và một việc có thể giúp.', 'Suggest another time and a task you can help with.'),
@@ -257,7 +257,7 @@
     },
     {
       title: tr('Nhiệm vụ 5 · Mọi người cùng giúp', 'Mission 5 · Everyone helps'),
-      story: tr('Các tình nguyện viên đang phân chia việc chuẩn bị. Hãy đọc danh sách, nhận ra từng người qua công việc và mô tả, rồi viết tin nhắn xác nhận phần việc của bạn.', 'The volunteers are dividing up the preparations. Read the list, identify people by their jobs and descriptions, then write a message confirming your task.'),
+      story: tr('Các tình nguyện viên đang phân chia việc chuẩn bị. Hãy đọc danh sách và nhận ra từng người qua công việc, thời gian cùng mô tả của họ.', 'The volunteers are dividing up the preparations. Read the list and identify people by their jobs, times, and descriptions.'),
       readingTitle: tr('Danh sách tình nguyện viên và sơ đồ', 'A volunteer list and a location note'),
       readingIntro: tr('Ghép người với nhiệm vụ, đọc giờ theo thứ tự và tìm vị trí của căn phòng.', 'Match people to their tasks, follow the times in order, and find the room location.'),
       sources: [
@@ -303,11 +303,11 @@
       ],
       writing: {
         title: tr('Xác nhận phần việc của bạn', 'Confirm your volunteer task'),
-        prompt: tr('Viết khoảng 45–55 từ cho Zoé. Xác nhận bạn sẽ mang cốc đến lúc 9 giờ 30, hỏi cốc ở đâu, rồi đề nghị giúp thêm một việc sau khi sắp xếp bàn.', 'Write about 45–55 words to Zoé. Confirm that you will bring cups at 9:30, ask where they are, then offer to help with another task after the tables are set up.'),
+        prompt: tr('Viết khoảng 45–55 từ cho Zoé. Xác nhận bạn sẽ mang cốc đến lúc 9 giờ 30, cho biết cốc dự phòng ở trong tủ gần cửa, đề nghị giúp chuẩn bị trò chơi sau khi sắp xếp bàn và hỏi Zoé có đồng ý không.', 'Write about 45–55 words to Zoé. Confirm you will bring cups at 9:30, mention that spare cups are in the cupboard near the door, offer to help prepare the games after the tables are set up, and ask if that works for Zoé.'),
         requirements: [
           tr('Xác nhận nhiệm vụ và giờ cụ thể.', 'Confirm the task and a specific time.'),
-          tr('Đặt câu hỏi về vị trí cốc.', 'Ask where the cups are.'),
-          tr('Đề nghị giúp thêm bằng một câu đơn giản.', 'Offer additional help in a simple sentence.')
+          tr('Nêu vị trí cốc dự phòng.', 'Mention where the spare cups are.'),
+          tr('Đề nghị giúp thêm và hỏi Zoé có đồng ý không.', 'Offer additional help and ask if Zoé agrees.')
         ],
         review: [
           tr('Mình đã ghi việc cần làm và giờ.', 'I included the task and time.'),
@@ -321,13 +321,13 @@
           ['Après, je peux aider à…', 'Sau đó, mình có thể giúp…', 'Afterwards, I can help…'],
           ['Il faut…', 'Cần phải…', 'We need to…']
         ],
-        sample: 'Bonjour Zoé ! Je confirme : je peux apporter les gobelets dimanche à 9 h 30. Où sont-ils ? Je peux les prendre dans le placard près de la porte. Après avoir installé les tables, je peux aussi aider Nora avec les jeux. Est-ce que cela te va ? À bientôt, Linh.',
+        sample: 'Bonjour Zoé ! Je confirme : je peux apporter les gobelets dimanche à 9 h 30. Les gobelets de réserve sont dans le placard près de la porte. Après avoir installé les tables, je peux aussi aider Nora avec les jeux. Est-ce que cela te va ? À bientôt, Linh.',
         end: tr('Mọi thứ đã sẵn sàng. Sau lễ hội, Zoé sẽ kể lại những khoảnh khắc đáng nhớ.', 'Everything is ready. After the festival, Zoé will share some favourite memories.')
       }
     },
     {
       title: tr('Nhiệm vụ 6 · Một tấm bưu thiếp đáng nhớ', 'Mission 6 · A postcard to remember'),
-      story: tr('Lễ hội đã kết thúc. Zoé gửi một tấm bưu thiếp kể về những gì đã xảy ra và điều cô ấy yêu thích. Đọc để theo dõi các sự kiện, rồi viết về trải nghiệm của bạn.', 'The festival is over. Zoé sends a postcard about what happened and what she enjoyed. Read to follow the events, then write about your own experience.'),
+      story: tr('Lễ hội đã kết thúc. Zoé gửi một tấm bưu thiếp kể về những gì đã xảy ra và điều cô ấy yêu thích. Đọc để theo dõi các sự kiện và tìm lý do cô ấy thích buổi lễ.', 'The festival is over. Zoé sends a postcard about what happened and what she enjoyed. Follow the events and find out why she liked the festival.'),
       readingTitle: tr('Bưu thiếp sau lễ hội', 'A postcard after the festival'),
       readingIntro: tr('Chú ý các sự kiện đã xảy ra, cảm xúc của Zoé và lý do cô ấy thích buổi tối.', 'Notice what happened, how Zoé felt, and why she enjoyed the evening.'),
       sources: [
@@ -362,7 +362,7 @@
       ],
       writing: {
         title: tr('Kể về trải nghiệm của bạn', 'Write about your experience'),
-        prompt: tr('Viết ít nhất 60 từ cho một người bạn. Kể lại một hoạt động trong tuần giao lưu, nói bạn thích hoặc không thích điều gì và giải thích vì sao. Dùng trình tự dễ hiểu, lời chào và lời kết.', 'Write at least 60 words to a friend. Describe one activity from the exchange week, say what you liked or disliked and explain why. Use a clear sequence, greeting, and closing.'),
+        prompt: tr('Viết ít nhất 60 từ cho một người bạn về lễ hội Chủ Nhật ở Belle-Rive. Trời đẹp; hàng xóm đến lúc 11 giờ, mọi người cùng kê bàn, trẻ em chơi trong sân và mọi người chia sẻ món ăn. Kể lại hoạt động, nêu điều bạn thích hoặc không thích và giải thích vì sao. Dùng trình tự dễ hiểu, lời chào và lời kết.', 'Write at least 60 words to a friend about Sunday’s festival in Belle-Rive. The weather was nice; neighbours arrived at 11, everyone set up tables, children played in the courtyard, and people shared a meal. Describe the activities, say what you liked or disliked and why, and use a clear sequence, greeting, and closing.'),
         requirements: [
           tr('Kể ít nhất một việc đã xảy ra.', 'Describe at least one thing that happened.'),
           tr('Nêu ý kiến và giải thích bằng parce que hoặc từ nối khác.', 'Give an opinion and explain it with parce que or another connector.'),
