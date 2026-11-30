@@ -33,10 +33,10 @@ main{line-height:1.65}.status{display:inline-block;padding:5px 12px;border-radiu
 <section class="card content" aria-labelledby="mission-title">
 <span class="status" id="status">Đã mở</span>
 <h2 id="mission-title">Chiến dịch · Lễ hội ở Belle-Rive</h2>
-<p id="description">Sáu nhiệm vụ truyện kết hợp đọc hiểu và viết tiếng Pháp, kèm bài tổng ôn DELF A2 về đọc và viết. Có giao diện tiếng Việt và tiếng Anh.</p>
-<h3 id="readyTitle">Sẵn sàng giúp Belle-Rive tổ chức lễ hội?</h3>
-<p id="readyText">Đọc tin nhắn, áp phích, lịch và thông báo; hoàn thành các nhiệm vụ viết, phiếu thông tin và bài tổng ôn.</p>
-<a class="btn" href="game-01/index.html" id="playLink">Chơi chiến dịch →</a>
+<p id="description">Chọn phần đọc hiểu tối đa 330 điểm hoặc phần luyện viết riêng. Có thể hoàn thành, chia sẻ điểm đọc rồi mới bắt đầu phần viết.</p>
+<h3 id="readyTitle">Chọn kỹ năng bạn muốn luyện trước</h3>
+<p id="readyText">Hai phần có thể chơi độc lập: đọc hiểu với bảng điểm riêng, hoặc luyện viết và tự xem lại.</p>
+<a class="btn" href="game-01/index.html" id="playLink">Chọn phần đọc hoặc viết →</a>
 </section>
 </main>
 <footer class="llg-footer" style="text-align:center;color:#597198;font:0.9rem system-ui,Arial,sans-serif;margin:28px auto 0;padding:0 16px 24px">Language Learning Games · #KhuongDo<div style="margin-top:12px"><a href="https://www.facebook.com/kunido/" target="_blank" rel="noopener noreferrer" style="color:#1877f2;text-decoration:none;font-weight:650">ⓕ Retrouvez-moi sur Facebook ↗</a></div></footer>
@@ -49,24 +49,24 @@ main{line-height:1.65}.status{display:inline-block;padding:5px 12px;border-radiu
     vi: {
       button: 'English', label: 'Chuyển ngôn ngữ sang tiếng Anh', title: 'DELF A2 · Đọc và viết tiếng Pháp · #KhuongDo',
       description: 'Luyện đọc hiểu và viết tiếng Pháp trình độ A2 qua các trò chơi tương tác.',
-      subtitle: 'Đọc hiểu, viết và tiến bộ trong tiếng Pháp', nav: 'Điều hướng',
+      subtitle: 'Luyện riêng kỹ năng đọc hiểu và viết tiếng Pháp', nav: 'Điều hướng',
       back: 'Tất cả trò chơi tiếng Pháp', status: 'Đã mở',
       mission: 'Chiến dịch · Lễ hội ở Belle-Rive',
-      text: 'Sáu nhiệm vụ truyện kết hợp đọc hiểu và viết tiếng Pháp, kèm bài tổng ôn DELF A2 về đọc và viết. Có giao diện tiếng Việt và tiếng Anh.',
-      ready: 'Sẵn sàng giúp Belle-Rive tổ chức lễ hội?',
-      readyText: 'Đọc tin nhắn, áp phích, lịch và thông báo; hoàn thành các nhiệm vụ viết, phiếu thông tin và bài tổng ôn.',
-      play: 'Chơi chiến dịch →', analytics: 'Tùy chọn phân tích'
+      text: 'Chọn phần đọc hiểu tối đa 330 điểm hoặc phần luyện viết riêng. Có thể hoàn thành, chia sẻ điểm đọc rồi mới bắt đầu phần viết.',
+      ready: 'Chọn kỹ năng bạn muốn luyện trước',
+      readyText: 'Hai phần có thể chơi độc lập: đọc hiểu với bảng điểm riêng, hoặc luyện viết và tự xem lại.',
+      play: 'Chọn phần đọc hoặc viết →', analytics: 'Tùy chọn phân tích'
     },
     en: {
       button: 'Tiếng Việt', label: 'Switch language to Vietnamese', title: 'DELF A2 · French reading and writing · #KhuongDo',
       description: 'Practise A2 French reading and writing through interactive games.',
-      subtitle: 'Read, write, and make progress in French', nav: 'Navigation',
+      subtitle: 'Practise French Reading and Writing separately', nav: 'Navigation',
       back: 'All French games', status: 'Available',
       mission: 'Campaign · The Belle-Rive Festival',
-      text: 'Six story missions combine French reading and writing, followed by a DELF A2-style review of both skills. The interface is available in Vietnamese and English.',
-      ready: 'Ready to help Belle-Rive prepare for the festival?',
-      readyText: 'Read messages, posters, schedules, and notices; complete writing tasks, a form, and the final review.',
-      play: 'Play the campaign →', analytics: 'Analytics preferences'
+      text: 'Choose Reading for up to 330 points or start Writing practice separately. Finish and share your Reading score before beginning Writing if you prefer.',
+      ready: 'Choose which skill to practise first',
+      readyText: 'The tracks are independent: Reading has its own score; Writing is self-reviewed.',
+      play: 'Choose Reading or Writing →', analytics: 'Analytics preferences'
     }
   };
   let language = document.documentElement.lang === 'en' ? 'en' : 'vi';

@@ -8,7 +8,7 @@
 
 ## 1. Product goal
 
-Create a welcoming, browser-based adventure for Vietnamese- and English-speaking learners. A visible language button lets players switch the interface language between Vietnamese (the default for a new player) and English. Interface text, story narration, instructions, hints, and explanations use the selected language; French is the language learners practise through short everyday texts and purposeful writing. Reading and writing are the first two skills in scope and should reinforce one another: information found in a French text gives the learner a reason to write in French.
+Create a welcoming, browser-based adventure for Vietnamese- and English-speaking learners. A visible language button lets players switch the interface language between Vietnamese (the default for a new player) and English. Interface text, story narration, instructions, hints, and explanations use the selected language; French is the language learners practise through short everyday texts and purposeful writing. Reading and writing are separate selectable tracks so a learner can finish and share a Reading score without first completing a long combined round, then play Writing independently.
 
 The game is a learning aid, not an official DELF test or a guarantee of exam readiness. Listening and speaking are outside this first release.
 
@@ -16,36 +16,36 @@ The game is a learning aid, not an official DELF test or a guarantee of exam rea
 
 The learner arrives in the fictional French town of Belle-Rive as a guest at a week-long cultural exchange. Narration in the selected interface language welcomes the learner and introduces Zoé, a local volunteer preparing the town’s **Fête des Voisins**. French messages, notices, schedules, and local adverts contain the details needed to help the neighbours. With optional explanations in the selected interface language, the learner reads these clues and writes in French to help the festival happen.
 
-Each episode pairs a reading discovery with a writing action. Characters remember the learner’s help, new places and people become available, and collected “souvenirs” fill a travel journal. Progress comes from trying, learning from feedback, and revising—not from losing the story after a mistake.
+Both tracks follow the same six-episode story, but are completed independently. Reading earns objective points; Writing uses prompts that include the information needed for the task, self-review, and original samples. Characters remember the learner’s help, new places and people become available, and collected “souvenirs” fill a travel journal. Progress comes from trying, learning from feedback, and revising—not from losing the story after a mistake.
 
 ### Episode outline
 
-| Episode | Story beat and reading | Writing action | Language practice |
-| --- | --- | --- | --- |
-| 1. Bienvenue à Belle-Rive | Read Zoé’s welcome message and a simple arrival notice. | Reply to Zoé with arrival details and one question. | Greetings, personal details, dates and times |
-| 2. Le quartier en fête | Read a neighbourhood notice and a short local advert. | Invite a neighbour and give the essential event details. | Places, activities, invitations, near-future plans |
-| 3. Le marché du samedi | Read a market schedule, stall descriptions, or a short menu. | Complete a simple order form and send a message to arrange a meeting place and time. | Prices, quantities, preferences, time expressions, form fields |
-| 4. Un petit imprévu | Read a message explaining a change of plan. | Apologise, explain a simple problem, and suggest another plan. | Everyday problems, polite requests, simple reasons |
-| 5. La fête se prépare | Read short messages from different volunteers and identify who will do what. | Write a brief note confirming a task or asking for help. | Instructions, sequence, familiar connectors |
-| 6. Le souvenir de Belle-Rive | Read a short follow-up message or festival notice. | Write a postcard or email about the week and thank a character. | Past events, opinions, familiar past-tense forms |
+| Episode | Story beat | Reading track | Writing track | Language practice |
+| --- | --- | --- | --- | --- |
+| 1. Bienvenue à Belle-Rive | Arrive in Belle-Rive and meet Zoé. | Read Zoé’s welcome message and station notice. | Reply to Zoé with arrival details and one question; the prompt supplies the arrival details. | Greetings, personal details, dates and times |
+| 2. Le quartier en fête | Help invite neighbours to the festival. | Read a neighbourhood poster and activity notice. | Invite a neighbour and give event details; the prompt supplies them. | Places, activities, invitations, near-future plans |
+| 3. Le marché du samedi | Visit the Saturday market. | Read a market schedule and menu. | Complete an order form and arrange a meeting; the prompt supplies prices and order details. | Prices, quantities, preferences, time expressions, form fields |
+| 4. Un petit imprévu | Adapt to a change in the festival plan. | Read a message explaining the change. | Apologise, explain a simple problem, and suggest another plan; the prompt supplies the updated plan. | Everyday problems, polite requests, simple reasons |
+| 5. La fête se prépare | Help volunteers prepare the event. | Read volunteer messages and identify who does what. | Confirm a task, state where to find supplies, and offer help. | Instructions, sequence, familiar connectors |
+| 6. Le souvenir de Belle-Rive | Remember the festival after it ends. | Read a follow-up postcard and schedule. | Write a postcard or forum post about the week using details included in the prompt. | Past events, opinions, familiar past-tense forms |
 
-Episode contexts and names are original. Reading questions must require understanding the text (for example, locating a time or matching a person to a plan), rather than guessing from isolated vocabulary.
+Episode contexts and names are original. Reading questions must require understanding the text (for example, locating a time or matching a person to a plan), rather than guessing from isolated vocabulary. Writing prompts must be self-contained so Writing practice does not depend on having completed its corresponding Reading mission.
 
 ## 3. DELF A2 coverage and exam-style review
 
 The campaign is a practice aid, not a replica of the official exam. France Éducation international describes the A2 reading test as four exercises in 30 minutes and written production as two texts of at least 60 words in 45 minutes. Task formats and topics can vary; the game uses original practice material and does not predict an exam result.
 
-The six story episodes build everyday reading and short-message writing skills. After the story, a review contains four original reading exercise groups and two independent French writing tasks, each with a 60-word minimum. Suggested timings are about 30 minutes for the reading review and 45 minutes for both writing tasks. Objective questions can be retried and explained; writing is self-reviewed and is not automatically graded.
+The game offers two independent tracks. **Reading** includes six episode activities and a four-exercise final review: 33 objective questions worth 10 points each, for a maximum of **330 reading points**. At the end, show the result and let players share the score or begin Writing. **Writing** includes six episode tasks, the market order form, and two independent final writing tasks, each with a 60-word minimum. Writing can be started directly and is self-reviewed rather than automatically graded; it does not add to the Reading score. Suggested timings are about 30 minutes for the Reading review and 45 minutes for both final Writing tasks.
 
-| DELF A2 practice objective | Campaign practice | Review evidence |
+| DELF A2 practice objective | Reading track | Writing track |
 | --- | --- | --- |
-| Identify text type, audience, purpose, and main idea | Welcome message, festival poster, market notice/menu, volunteer list, postcard | Public notice, service information, personal message, and forum post; prompts ask about purpose and content |
-| Locate practical details and distinguish related information | Dates, times, places, prices, opening hours, instructions, and plan changes across Episodes 1–6 | Two detail questions in each of four reading groups |
-| Match people to plans and understand simple sequence | Episode 5 volunteer matching and task order; Episodes 2 and 6 event schedules | Questions on explicit details and chronological meaning |
-| Support an answer with text evidence; understand true/false statements | Retry feedback points to a source clue throughout the campaign | Episode 3 of the review asks a true/false question and then asks which sentence supports it |
-| Complete short functional writing for a clear recipient and purpose | Replies, invitations, arrangements, apologies, confirmations, and a simple order form | One forum-style account/opinion and one informal reply to an invitation, each at least 60 words |
-| Use suitable greeting, closing, register, and requested information | Self-review checklists in the story writing tasks | The invitation reply checklist explicitly checks a friendly register, greeting/closing, an apology, reason, and alternative |
-| Connect simple ideas and express a reason, opinion, or sequence | Story tasks recycle *et*, *mais*, *parce que*, *puis*, and familiar present/past forms | The account task prompts for an opinion and reason; both tasks include a self-review checklist |
+| Identify text type, audience, purpose, and main idea | Welcome message, festival poster, market notice/menu, volunteer list, postcard; final review adds public notice, service information, personal message, and forum post | Prompts state a clear recipient, purpose, register, and requested content |
+| Locate practical details and distinguish related information | Dates, times, places, prices, opening hours, instructions, and plan changes; four final-review exercise groups | Task prompts provide the details needed without requiring completion of the Reading track |
+| Match people to plans and understand simple sequence | Episode 5 volunteer matching and task order; schedules in Episodes 2 and 6 | Use sequence words to organize a message or account |
+| Support an answer with text evidence; understand true/false statements | Retry feedback points to source clues; final review includes a true/false question and evidence selection | Not automatically scored |
+| Complete short functional writing for a clear recipient and purpose | Not scored in this track | Replies, invitations, arrangements, apologies, confirmations, an order form, a forum-style account/opinion, and an informal invitation reply |
+| Use suitable greeting, closing, register, and requested information | Not scored in this track | Self-review checklists; final invitation reply checks a friendly register, greeting/closing, apology, reason, and alternative |
+| Connect simple ideas and express a reason, opinion, or sequence | Questions check explicit meaning and chronology | Recycle *et*, *mais*, *parce que*, *puis*, and familiar present/past forms; self-review supports opinions and reasons |
 
 This mapping is a coverage plan for the skills selected for this release, not a claim that the campaign covers every possible DELF A2 topic or guarantees readiness. Review content and time guidance must be revisited if official exam guidance changes.
 
@@ -57,15 +57,25 @@ This mapping is a coverage plan for the skills selected for this release, not a 
 
 ## 4. Learning experience
 
-### Core episode loop
+### Separate skill tracks
 
-1. **Story briefing:** Narration in the selected interface language explains the situation and communication goal, introducing any essential French expressions.
-2. **Read:** The learner reads an original A2-appropriate text in French. Optional hints explain useful French words or phrases in the selected interface language without revealing the answer.
-3. **Understand:** Questions in the selected interface language check the main idea and useful details in the French text. Use varied formats such as multiple choice, matching, or selecting information from a schedule.
-4. **Learn from feedback:** Correct and incorrect answers receive a concise explanation in the selected interface language, pointing to the relevant French words or sentence. Let the learner try again.
-5. **Write:** An instruction in the selected interface language states the recipient, purpose, and required details. The learner writes the requested message in French, with an optional planning checklist and useful French phrases explained in the selected language.
-6. **Review and reflect:** Self-review guidance in the selected interface language helps the learner check their French message against a short rubric, compare it with an original French sample response, and revise it.
-7. **Continue the story:** Award the episode’s journal item and show the next story beat. Do not make plot access depend on perfect spelling or a single first attempt.
+The start screen offers **Reading** and **Writing** as distinct choices. Completing one track is never a prerequisite for starting the other.
+
+**Reading track**
+
+1. Read an original A2-appropriate French text. Optional hints explain useful French words or phrases in the selected interface language without revealing the answer.
+2. Answer questions in the selected interface language about the main idea and useful details. Use varied formats such as multiple choice, matching, or selecting information from a schedule.
+3. Give retry feedback with an explanation pointing to relevant French words or sentences.
+4. Continue through six reading episodes and four final reading exercises. At completion, display the 330-point Reading result, offer score sharing, and provide a direct option to start Writing.
+
+**Writing track**
+
+1. Read a standalone prompt in the selected interface language that provides the recipient, purpose, required details, and any contextual facts needed; do not require the player to have completed a reading episode.
+2. Write in French with optional phrases, a word count, and a self-review checklist.
+3. Compare with an original French sample and revise. Do not award or imply an automatic language-quality score.
+4. Continue through six writing episodes, including the order form, then complete two final writing tasks. Finish on a separate writing completion screen.
+
+The tracks share story characters and setting, but not progress gates or scores. Completing Reading can lead directly to a share action or the independent Writing track.
 
 Keep controls and instructions clear for a beginner and write them in natural, plain Vietnamese or English according to the selected language. Keep French texts, answers, and model messages clearly distinguished as learning content. Explain grammar and vocabulary in the selected interface language, using French examples; make hints optional so they support rather than interrupt independent practice.
 
@@ -86,7 +96,7 @@ Writing is open-ended. In the static first release, do **not** claim to automati
 - Show an original sample response after the learner has attempted the task. Highlight useful phrases and explain that other correct answers are possible.
 - If an exercise checks objective constraints (for example, required details selected from a list), report only those constraints; do not label them as a full language-quality score.
 
-Reading questions may be scored automatically when answers are objective. Show progress and a friendly explanation, not a punitive grade. Any stars or points reward practice and completion; they must not be presented as an official DELF score.
+Reading questions may be scored automatically when answers are objective. Show progress and a friendly explanation, not a punitive grade. The 330-point total is a game score for Reading only, not an official DELF score. Writing remains unscored and may be started or replayed independently.
 
 ## 5. Curriculum and content principles
 
@@ -133,10 +143,13 @@ Check each selected item against A2 suitability before using it. Some library re
 
 ## 8. Acceptance criteria for the campaign release
 
-- All six story episodes pair original French reading content with purposeful writing tasks; the market episode also includes a structured order-form exercise.
-- The final review contains four original reading exercise groups and two independent writing tasks with a 60-word minimum each; the tasks and suggested timings are clearly identified as practice, not an official test.
+- The start screen presents Reading and Writing as separate tracks, and Writing can be started without completing Reading.
+- Reading contains six episode activities and four original final-review exercises (33 objective questions total), with a maximum shareable score of 330.
+- After completing Reading, show the result and controls to share the score or start the independent Writing track.
+- Writing contains six standalone writing tasks, a structured market order form, and two independent final writing tasks with a 60-word minimum each; its prompts include all facts needed without requiring Reading content.
+- Suggested exam timings and task lengths are clearly identified as practice, not an official test; Writing is self-reviewed and never included in the Reading score.
 - Reading questions test purpose and explicit details, include varied text types and matching, and give retry/reveal feedback with an explanation or text clue.
-- Writing prompts identify audience, purpose, and required details; story tasks include self-review and original sample responses, while final review tasks include self-review checklists.
-- A learner can retry reading questions, switch the Vietnamese/English interface without losing the current answer or draft, and complete or replay the campaign.
+- Writing prompts identify audience, purpose, and required details; writing tasks include self-review and original sample responses.
+- A learner can retry reading questions, switch the Vietnamese/English interface without losing the current answer or draft, and complete or replay either track.
 - The Vietnamese/English language button and both interface translations work on a narrow mobile viewport and with a keyboard; switching language preserves progress and draft text, and French practice content displays correctly with accents.
 - The game uses original learning content, does not claim to provide official DELF scoring, and passes the repository’s applicable link, script, and game-logic checks before publication.
