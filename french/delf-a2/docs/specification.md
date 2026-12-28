@@ -37,6 +37,18 @@ Game 02 uses a new setting and cast: the learner helps Nina prepare Port-Lumièr
 
 The independent Writing path uses self-contained prompts for the same story situations, with short response tasks, phrase hints, self-review checklists, and two final prompts of at least 60 words. The player can start either path without completing the other. The local `knowledge/Français/Leçon/Compréhension écrite/Le vélo dans la ville.docx` is used only as a thematic vocabulary reference (e.g. cycle lanes, everyday trips, and city travel); all story texts, questions, and writing samples are original. The source lesson is more advanced than A2 in places, so only common, context-supported vocabulary is selected and no source passage is reproduced.
 
+### Game 03: Moka’s Pawprint Mystery
+
+Game 03 follows a new volunteer at the Les Petites Pattes animal shelter, helping a lost dog named Moka reunite with his family. Four story stages use original A2-level notices, messages, directions, and an open-day poster to practise everyday vocabulary for volunteering, pets, identifying details, appointments, and local travel. Three questions per story stage and eight questions across four review texts make a separate 200-point Reading track.
+
+Writing is an independent track with four short functional messages and two final tasks of at least 60 words. Prompts provide the required details; learners can use phrase hints, self-review checklists, and original samples. Writing is not automatically scored. The campaign includes one original illustration used on the catalog card and in the story and Reading screens. All passages, prompts, questions, and samples are original and do not reproduce the local learning materials.
+
+### Game 04: The Road Trip with Camille
+
+Game 04 follows Camille, a licensed driver, and the learner as a passenger helping navigate a trip to Saint-Aubin for a family birthday. Four original story stages practise A2 reading of an itinerary, a roadworks notice and detour, a traffic update and rest-stop board, and parking information. Twelve story questions and eight questions across four review texts make a separate 200-point Reading track.
+
+The independent Writing track contains four short messages and two final tasks of at least 60 words, with self-review checklists and original samples. Vocabulary covers traffic, directions, road closures, delays, rest stops, carpooling, and parking. The story is passenger-focused and does not teach driving technique or jurisdiction-specific traffic law; all reading and writing materials are original.
+
 ## 3. DELF A2 coverage and exam-style review
 
 The campaign is a practice aid, not a replica of the official exam. France Éducation international describes the A2 reading test as four exercises in 30 minutes and written production as two texts of at least 60 words in 45 minutes. Task formats and topics can vary; the game uses original practice material and does not predict an exam result.
