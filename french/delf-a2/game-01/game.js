@@ -12,6 +12,7 @@ const WRITING_GAME_ID = `${GAME_ID}_writing`;
 const ui = {
   vi: {
     gameTitle: '🏮 Lễ hội ở Belle-Rive',
+    storyIllustrationAlt: 'Minh họa lễ hội hàng xóm ở Belle-Rive, nơi Zoé chào đón Linh giữa những dây cờ và quầy thức ăn.',
     subtitle: 'Hai phần luyện tập riêng · Đọc hiểu 330 điểm hoặc luyện viết',
     eyebrow: 'DELF A2 · CHỌN PHẦN ĐỌC HOẶC VIẾT',
     back: '← DELF A2',
@@ -104,6 +105,7 @@ const ui = {
   },
   en: {
     gameTitle: '🏮 The Belle-Rive Festival',
+    storyIllustrationAlt: 'Illustration of the Belle-Rive neighbourhood festival, where Zoé welcomes Linh among bunting and food stalls.',
     subtitle: 'Two separate tracks · 330-point Reading or Writing practice',
     eyebrow: 'DELF A2 · CHOOSE READING OR WRITING',
     back: '← DELF A2',
@@ -408,6 +410,9 @@ function renderIntro(panel) {
   const c = ui[language];
   el('p', 'episode-marker', `${c.episode} ${state.episodeIndex + 1} / ${episodes.length}`, panel);
   el('h2', '', tr(episode.title), panel);
+  if (state.episodeIndex === 0) {
+    renderStoryIllustration(panel, c.storyIllustrationAlt);
+  }
   const story = el('div', 'story-card', state.mode === 'writing' ? c.writingMissionIntro : tr(episode.story), panel);
   story.lang = language;
   const actions = el('div', 'actions', null, panel);
@@ -415,6 +420,13 @@ function renderIntro(panel) {
     state.phase = state.mode === 'reading' ? 'reading' : 'writing';
     render();
   }));
+}
+
+function renderStoryIllustration(parent, alt, isReading = false) {
+  const illustration = el('img', `story-illustration${isReading ? ' reading-illustration' : ''}`, null, parent);
+  illustration.src = 'assets/belle-rive-festival.svg';
+  illustration.alt = alt;
+  illustration.decoding = 'async';
 }
 
 function renderSources(parent, sources) {
@@ -454,6 +466,7 @@ function renderVocabulary(parent, vocabulary) {
 function renderReadingBlock(panel, task, reading, context) {
   const c = ui[language];
   el('h2', '', tr(task.title), panel);
+  renderStoryIllustration(panel, c.storyIllustrationAlt, true);
   el('p', 'muted', tr(task.intro), panel);
   if (context.showExamTime) el('p', 'exam-time', c.readingExamTime, panel);
   renderSources(panel, task.sources);

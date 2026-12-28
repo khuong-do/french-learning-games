@@ -14,8 +14,11 @@ try {
 }
 </script>
 <style>*{box-sizing:border-box}body{margin:0;background:#f2f6fc;color:#142b53;font-family:system-ui,Arial,sans-serif}.wrap{max-width:920px;margin:auto;padding:30px 18px 55px}header{text-align:center;padding:25px 5px}h1{font-size:clamp(2rem,5vw,3rem);margin:12px 0}.sub{color:#5b7291}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:20px}.card{background:white;border:1px solid #dce5f2;border-radius:20px;overflow:hidden;box-shadow:0 8px 28px #173c7612}.card img{width:100%;aspect-ratio:3/2;object-fit:cover}.content{padding:23px}.content h2{margin:0 0 10px}.content p{color:#5b7291}.btn{display:block;text-align:center;text-decoration:none;background:#193d7d;color:white;border-radius:12px;padding:14px;font-weight:750}.btn:hover{background:#2860b3}.emoji{font-size:58px;text-align:center;padding:40px 10px 10px}footer{text-align:center;color:#657a97;margin-top:40px}a.back{display:inline-block;margin:0 0 24px;color:#194d95}
-main{line-height:1.65}.status{display:inline-block;padding:5px 12px;border-radius:20px;background:#eaf0fb;color:#193d7d;font-weight:650;font-size:.9rem}a:focus-visible{outline:3px solid #3276d2;outline-offset:4px}.content h3{margin-bottom:8px}
+main{line-height:1.65}a:focus-visible{outline:3px solid #3276d2;outline-offset:4px}.content h3{margin-bottom:8px}
 .language-toggle{float:right;padding:8px 12px;border:1px solid #c9d8ec;border-radius:10px;background:#fff;color:#193d7d;font:700 14px system-ui;cursor:pointer}.language-toggle:focus-visible{outline:3px solid #3276d2;outline-offset:3px}
+</style>
+<style>
+.card img.campaign-image { display: block; width: calc(100% + 46px); aspect-ratio: 16 / 7; object-fit: cover; margin: -23px -23px 20px; }
 </style>
 <script src="../../shared/analytics.js"></script>
 <script src="../../shared/rewards.js"></script>
@@ -31,12 +34,28 @@ main{line-height:1.65}.status{display:inline-block;padding:5px 12px;border-radiu
 <nav aria-label="Điều hướng" id="navigation"><a class="back" href="../index.html" id="backLink">Tất cả trò chơi tiếng Pháp</a></nav>
 <main>
 <section class="card content" aria-labelledby="mission-title">
-<span class="status" id="status">Đã mở</span>
+<img class="campaign-image" id="game01-image" src="game-01/assets/belle-rive-festival.svg" alt="Minh họa lễ hội hàng xóm ở Belle-Rive với dây cờ, quầy bánh và bàn thức ăn.">
 <h2 id="mission-title">Chiến dịch · Lễ hội ở Belle-Rive</h2>
-<p id="description">Chọn phần đọc hiểu tối đa 330 điểm hoặc phần luyện viết riêng. Có thể hoàn thành, chia sẻ điểm đọc rồi mới bắt đầu phần viết.</p>
-<h3 id="readyTitle">Chọn kỹ năng bạn muốn luyện trước</h3>
-<p id="readyText">Hai phần có thể chơi độc lập: đọc hiểu với bảng điểm riêng, hoặc luyện viết và tự xem lại.</p>
-<a class="btn" href="game-01/index.html" id="playLink">Chọn phần đọc hoặc viết →</a>
+<p id="description">Khám phá Belle-Rive qua sáu chặng truyện. Luyện tiếng Pháp về chào đón bạn bè, lễ hội khu phố, đi chợ, các tình huống thường ngày và chia sẻ trải nghiệm; chọn phần đọc tối đa 330 điểm hoặc luyện viết.</p>
+<a class="btn" href="game-01/index.html" id="playLink">Chơi chiến dịch</a>
+</section>
+<section class="card content" style="margin-top:20px" aria-labelledby="game-02-title">
+<img class="campaign-image" id="game02-image" src="game-02/assets/green-journeys.svg" alt="Minh họa Nina và Linh đạp xe qua Port-Lumière trong Ngày hội những chuyến đi xanh.">
+<h2 id="game-02-title">Chiến dịch · Bí mật những chuyến đi xanh</h2>
+<p id="game02-description">Khám phá Port-Lumière qua bốn chặng truyện. Học từ vựng xe đạp, chỉ đường, sửa xe và đi lại trong thành phố; chọn phần đọc tối đa 200 điểm hoặc phần viết riêng.</p>
+<a class="btn" href="game-02/index.html" id="game02-link">Chơi chiến dịch</a>
+</section>
+<section class="card content" style="margin-top:20px" aria-labelledby="game-03-title">
+<img class="campaign-image" id="game03-image" src="game-03/assets/moka-reunion.svg" alt="Minh họa Moka đoàn tụ với gia đình bên ngoài mái ấm Les Petites Pattes.">
+<h2 id="game-03-title">Chiến dịch · Dấu vết của Moka</h2>
+<p id="game03-description">Giúp mái ấm Les Petites Pattes tìm lại chú chó Moka. Khám phá bốn chặng về hoạt động tình nguyện, thú cưng thất lạc, chỉ đường và ngày hội mở cửa; chọn phần đọc tối đa 200 điểm hoặc luyện viết.</p>
+<a class="btn" href="game-03/index.html" id="game03-link">Chơi chiến dịch</a>
+</section>
+<section class="card content" style="margin-top:20px" aria-labelledby="game-04-title">
+<img class="campaign-image" id="game04-image" src="game-04/assets/camille-roadtrip.svg" alt="Minh họa Camille lái xe và Linh xem bản đồ trên đường đến Saint-Aubin.">
+<h2 id="game-04-title">Chiến dịch · Chuyến đi cùng Camille</h2>
+<p id="game04-description">Đi cùng Camille trên hành trình bằng ô tô tới Saint-Aubin. Luyện từ vựng về giao thông, chỉ đường, đường vòng, trạm dừng và bãi đỗ; chọn phần đọc tối đa 200 điểm hoặc luyện viết.</p>
+<a class="btn" href="game-04/index.html" id="game04-link">Chơi chiến dịch</a>
 </section>
 </main>
 <footer class="llg-footer" style="text-align:center;color:#597198;font:0.9rem system-ui,Arial,sans-serif;margin:28px auto 0;padding:0 16px 24px">Language Learning Games · #KhuongDo<div style="margin-top:12px"><a href="https://www.facebook.com/kunido/" target="_blank" rel="noopener noreferrer" style="color:#1877f2;text-decoration:none;font-weight:650">ⓕ Retrouvez-moi sur Facebook ↗</a></div></footer>
@@ -50,23 +69,45 @@ main{line-height:1.65}.status{display:inline-block;padding:5px 12px;border-radiu
       button: 'English', label: 'Chuyển ngôn ngữ sang tiếng Anh', title: 'DELF A2 · Đọc và viết tiếng Pháp · #KhuongDo',
       description: 'Luyện đọc hiểu và viết tiếng Pháp trình độ A2 qua các trò chơi tương tác.',
       subtitle: 'Luyện riêng kỹ năng đọc hiểu và viết tiếng Pháp', nav: 'Điều hướng',
-      back: 'Tất cả trò chơi tiếng Pháp', status: 'Đã mở',
+      back: 'Tất cả trò chơi tiếng Pháp',
       mission: 'Chiến dịch · Lễ hội ở Belle-Rive',
-      text: 'Chọn phần đọc hiểu tối đa 330 điểm hoặc phần luyện viết riêng. Có thể hoàn thành, chia sẻ điểm đọc rồi mới bắt đầu phần viết.',
-      ready: 'Chọn kỹ năng bạn muốn luyện trước',
-      readyText: 'Hai phần có thể chơi độc lập: đọc hiểu với bảng điểm riêng, hoặc luyện viết và tự xem lại.',
-      play: 'Chọn phần đọc hoặc viết →', analytics: 'Tùy chọn phân tích'
+      text: 'Khám phá Belle-Rive qua sáu chặng truyện. Luyện tiếng Pháp về chào đón bạn bè, lễ hội khu phố, đi chợ, các tình huống thường ngày và chia sẻ trải nghiệm; chọn phần đọc tối đa 330 điểm hoặc luyện viết.',
+      play: 'Chơi chiến dịch', analytics: 'Tùy chọn phân tích',
+      game01ImageAlt: 'Minh họa lễ hội hàng xóm ở Belle-Rive với dây cờ, quầy bánh và bàn thức ăn.',
+      game02ImageAlt: 'Minh họa Nina và Linh đạp xe qua Port-Lumière trong Ngày hội những chuyến đi xanh.',
+      game02Title: 'Chiến dịch · Bí mật những chuyến đi xanh',
+      game02Description: 'Khám phá Port-Lumière qua bốn chặng truyện. Học từ vựng xe đạp, chỉ đường, sửa xe và đi lại trong thành phố; chọn phần đọc tối đa 200 điểm hoặc phần viết riêng.',
+      game02Play: 'Chơi chiến dịch',
+      game03ImageAlt: 'Minh họa Moka đoàn tụ với gia đình bên ngoài mái ấm Les Petites Pattes.',
+      game03Title: 'Chiến dịch · Dấu vết của Moka',
+      game03Description: 'Giúp mái ấm Les Petites Pattes tìm lại chú chó Moka. Khám phá bốn chặng về hoạt động tình nguyện, thú cưng thất lạc, chỉ đường và ngày hội mở cửa; chọn phần đọc tối đa 200 điểm hoặc luyện viết.',
+      game03Play: 'Chơi chiến dịch',
+      game04ImageAlt: 'Minh họa Camille lái xe và Linh xem bản đồ trên đường đến Saint-Aubin.',
+      game04Title: 'Chiến dịch · Chuyến đi cùng Camille',
+      game04Description: 'Đi cùng Camille trên hành trình bằng ô tô tới Saint-Aubin. Luyện từ vựng về giao thông, chỉ đường, đường vòng, trạm dừng và bãi đỗ; chọn phần đọc tối đa 200 điểm hoặc luyện viết.',
+      game04Play: 'Chơi chiến dịch'
     },
     en: {
       button: 'Tiếng Việt', label: 'Switch language to Vietnamese', title: 'DELF A2 · French reading and writing · #KhuongDo',
       description: 'Practise A2 French reading and writing through interactive games.',
       subtitle: 'Practise French Reading and Writing separately', nav: 'Navigation',
-      back: 'All French games', status: 'Available',
+      back: 'All French games',
       mission: 'Campaign · The Belle-Rive Festival',
-      text: 'Choose Reading for up to 330 points or start Writing practice separately. Finish and share your Reading score before beginning Writing if you prefer.',
-      ready: 'Choose which skill to practise first',
-      readyText: 'The tracks are independent: Reading has its own score; Writing is self-reviewed.',
-      play: 'Choose Reading or Writing →', analytics: 'Analytics preferences'
+      text: 'Explore Belle-Rive in six story stages. Practise French for welcoming friends, neighbourhood festivals, market visits, everyday situations, and sharing experiences; choose Reading for up to 330 points or Writing practice.',
+      play: 'Play campaign', analytics: 'Analytics preferences',
+      game01ImageAlt: 'Illustration of Belle-Rive’s neighbourhood festival with bunting, a bakery stall, and a shared-food table.',
+      game02ImageAlt: 'Illustration of Nina and Linh cycling through Port-Lumière for Green Journeys Day.',
+      game02Title: 'Campaign · The Green-Journey Mystery',
+      game02Description: 'Explore Port-Lumière in four story stages. Learn vocabulary for bicycles, directions, repairs, and city travel; choose Reading for up to 200 points or Writing practice.',
+      game02Play: 'Play campaign',
+      game03ImageAlt: 'Illustration of Moka reuniting with his family outside the Les Petites Pattes animal shelter.',
+      game03Title: 'Campaign · Moka’s Pawprint Mystery',
+      game03Description: 'Explore a local animal shelter in four story stages. Learn vocabulary for volunteering, lost pets, directions, and adoption events; choose Reading for up to 200 points or Writing practice.',
+      game03Play: 'Play campaign',
+      game04ImageAlt: 'Illustration of Camille driving while Linh reads a map on the way to Saint-Aubin.',
+      game04Title: 'Campaign · The Road Trip with Camille',
+      game04Description: 'Ride along with Camille on a trip to Saint-Aubin. Learn vocabulary for traffic, directions, detours, rest stops, and parking; choose Reading for up to 200 points or Writing practice.',
+      game04Play: 'Play campaign'
     }
   };
   let language = document.documentElement.lang === 'en' ? 'en' : 'vi';
@@ -82,13 +123,23 @@ main{line-height:1.65}.status{display:inline-block;padding:5px 12px;border-radiu
     document.getElementById('subtitle').textContent = t.subtitle;
     document.getElementById('navigation').setAttribute('aria-label', t.nav);
     document.getElementById('backLink').textContent = t.back;
-    document.getElementById('status').textContent = t.status;
     document.getElementById('mission-title').textContent = t.mission;
     document.getElementById('description').textContent = t.text;
-    document.getElementById('readyTitle').textContent = t.ready;
-    document.getElementById('readyText').textContent = t.readyText;
+    document.getElementById('game01-image').alt = t.game01ImageAlt;
     document.getElementById('playLink').textContent = t.play;
     document.getElementById('analyticsSettings').textContent = t.analytics;
+    document.getElementById('game-02-title').textContent = t.game02Title;
+    document.getElementById('game02-image').alt = t.game02ImageAlt;
+    document.getElementById('game02-description').textContent = t.game02Description;
+    document.getElementById('game02-link').textContent = t.game02Play;
+    document.getElementById('game-03-title').textContent = t.game03Title;
+    document.getElementById('game03-image').alt = t.game03ImageAlt;
+    document.getElementById('game03-description').textContent = t.game03Description;
+    document.getElementById('game03-link').textContent = t.game03Play;
+    document.getElementById('game-04-title').textContent = t.game04Title;
+    document.getElementById('game04-image').alt = t.game04ImageAlt;
+    document.getElementById('game04-description').textContent = t.game04Description;
+    document.getElementById('game04-link').textContent = t.game04Play;
   }
   button.addEventListener('click', () => {
     language = language === 'vi' ? 'en' : 'vi';

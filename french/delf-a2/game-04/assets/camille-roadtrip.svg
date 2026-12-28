@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">En route pour Saint-Aubin</title>
+  <desc id="desc">Camille drives safely while Linh checks the map on their road trip to Saint-Aubin.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9dff0"/>
+      <stop offset="1" stop-color="#f8e6bd"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#6e7c86"/>
+      <stop offset="1" stop-color="#43545e"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="26" fill="url(#sky)"/>
+  <circle cx="792" cy="69" r="40" fill="#ffda79"/>
+  <path d="M0 232q132-54 274 0t281 0q153-61 405 0v100H0Z" fill="#88b77f"/>
+  <path d="M0 291h960v129H0Z" fill="#d9bd8b"/>
+  <path d="M0 345q240-55 480 0t480 0v75H0Z" fill="url(#road)"/>
+  <path d="M0 377q240-42 480 0t480 0" fill="none" stroke="#fff1cd" stroke-width="7" stroke-dasharray="44 32"/>
+  <g fill="#4f8058" stroke="#3e5b4b" stroke-width="4">
+    <path d="M27 280q0-80 54-102 55 21 58 102Z"/>
+    <path d="M137 280q0-61 42-78 45 14 47 78Z"/>
+    <path d="M753 274q0-73 47-95 49 18 51 95Z"/>
+    <path d="M859 278q0-87 53-108 50 21 53 108Z"/>
+  </g>
+  <g fill="#a9c97f">
+    <circle cx="64" cy="218" r="9"/><circle cx="107" cy="245" r="8"/>
+    <circle cx="783" cy="210" r="9"/><circle cx="905" cy="205" r="9"/>
+  </g>
+  <g stroke="#3c5157" stroke-width="5" stroke-linejoin="round">
+    <path d="M702 175h158v91H702z" fill="#f3d09a"/>
+    <path d="m689 175 91-58 94 58Z" fill="#bf7663"/>
+    <path d="M731 203h43v63h-43zM792 203h43v40h-43z" fill="#8fb9b5"/>
+  </g>
+  <path d="M742 233h102" stroke="#f7ead1" stroke-width="4" stroke-dasharray="9 7"/>
+  <g stroke="#3d515b" stroke-width="5" stroke-linejoin="round">
+    <path d="M332 254 378 197h215l57 57 37 10v61H299v-48Z" fill="#df755c"/>
+    <path d="m389 205-38 47h104v-47Z" fill="#b7e0e5"/>
+    <path d="M468 205v47h105l-44-47Z" fill="#b7e0e5"/>
+    <path d="M310 263h365v37H310z" fill="#cc624f"/>
+    <path d="M327 267h44v18h-44zM640 267h19v18h-19z" fill="#ffe59a"/>
+    <circle cx="376" cy="307" r="28" fill="#33454d"/>
+    <circle cx="376" cy="307" r="12" fill="#d8e2d9"/>
+    <circle cx="626" cy="307" r="28" fill="#33454d"/>
+    <circle cx="626" cy="307" r="12" fill="#d8e2d9"/>
+  </g>
+  <g stroke="#445258" stroke-width="4">
+    <circle cx="449" cy="179" r="19" fill="#a96550"/>
+    <path d="M430 177q4-30 26-31 21 4 25 27-22-9-51 4Z" fill="#4b4143"/>
+    <path d="M429 204q20-14 40 1l17 42h-70Z" fill="#f0c35b"/>
+    <path d="M494 180q4-29 26-29 20 4 23 28-23-8-49 1Z" fill="#3e3a3e"/>
+    <circle cx="509" cy="181" r="18" fill="#c17d5a"/>
+    <path d="M490 205q20-14 40 1l17 41h-70Z" fill="#6ba6a2"/>
+  </g>
+  <path d="M458 232q9-22 20-30" fill="none" stroke="#3f5154" stroke-width="4" stroke-linecap="round"/>
+  <path d="M491 236 531 213l38 23-38 25Z" fill="#fff3d4" stroke="#43565b" stroke-width="3"/>
+  <path d="M504 233 531 217m-15 24 28-16m-3 24 20-12" stroke="#79a2aa" stroke-width="2"/>
+  <g stroke="#40575c" stroke-width="4" stroke-linejoin="round">
+    <path d="M835 95h89v95h-89z" fill="#5f9875"/>
+    <path d="M835 95h89v31h-89z" fill="#e1bd68"/>
+  </g>
+  <text x="879" y="117" text-anchor="middle" fill="#fff9e8" font-family="system-ui, sans-serif" font-size="12" font-weight="800">D12</text>
+  <text x="879" y="151" text-anchor="middle" fill="#fff9e8" font-family="system-ui, sans-serif" font-size="12" font-weight="800">SAINT-AUBIN</text>
+  <g fill="#fff4d8" font-family="system-ui, sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="258" y="67" width="419" height="43" rx="21" fill="#fff4d8" stroke="#40575c" stroke-width="3"/>
+    <text x="467" y="95" fill="#40575c" font-size="17">EN ROUTE AVEC CAMILLE</text>
+  </g>
+  <g fill="#fff2d6" stroke="#486257" stroke-width="3">
+    <path d="M204 292h73v40h-73z"/>
+    <path d="M204 292h73v13h-73z" fill="#e47b5d"/>
+  </g>
+  <text x="240" y="321" text-anchor="middle" fill="#486257" font-family="system-ui, sans-serif" font-size="11" font-weight="800">AIRE DES PINS</text>
+</svg>

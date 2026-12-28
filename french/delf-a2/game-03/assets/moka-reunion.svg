@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Moka retrouve sa famille</title>
+  <desc id="desc">Moka, a small white-and-brown dog, is reunited with Hugo outside Les Petites Pattes shelter.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#c5e5e0"/>
+      <stop offset="1" stop-color="#f8e6bf"/>
+    </linearGradient>
+    <linearGradient id="path" x2="0" y2="1">
+      <stop stop-color="#eacb98"/>
+      <stop offset="1" stop-color="#c99068"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="26" fill="url(#sky)"/>
+  <circle cx="805" cy="72" r="39" fill="#ffda79"/>
+  <path d="M0 238q160-64 320 0t320 0q170-55 320 0v182H0Z" fill="#8bb68b"/>
+  <path d="M0 307q165-30 325 0t318 0q160-30 317 0v113H0Z" fill="url(#path)"/>
+  <g stroke="#465b55" stroke-width="5" stroke-linejoin="round">
+    <path d="M82 142h278v157H82z" fill="#f3d09a"/>
+    <path d="m60 144 162-91 163 91Z" fill="#bd7863"/>
+    <path d="M124 185h68v114h-68z" fill="#89b8b2"/>
+    <path d="M235 178h91v56h-91z" fill="#fff1d3"/>
+    <path d="M222 143h111v24H222z" fill="#6d8b72"/>
+    <path d="M421 195h123v104H421z" fill="#e9b77f"/>
+    <path d="m407 195 76-49 76 49Z" fill="#db9270"/>
+    <path d="M452 228h60v71h-60z" fill="#91b9b2"/>
+  </g>
+  <text x="277" y="160" text-anchor="middle" fill="#fff8e6" font-family="system-ui, sans-serif" font-size="16" font-weight="800">LES PETITES PATTES</text>
+  <g fill="#4f7854" stroke="#465b55" stroke-width="4">
+    <path d="M20 284q3-61 47-77 47 15 50 77Z"/>
+    <path d="M826 289q0-67 52-84 47 20 51 84Z"/>
+    <path d="M753 290q0-48 38-61 39 15 41 61Z"/>
+  </g>
+  <g fill="#a6c77e">
+    <circle cx="54" cy="239" r="10"/><circle cx="90" cy="259" r="8"/>
+    <circle cx="855" cy="239" r="10"/><circle cx="898" cy="260" r="8"/>
+    <circle cx="777" cy="255" r="8"/><circle cx="815" cy="270" r="7"/>
+  </g>
+  <path d="M594 187q-20-20-39-5l12 42 39-2Z" fill="#a75e4c" stroke="#40504d" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="603" cy="168" r="29" fill="#b7795e" stroke="#40504d" stroke-width="5"/>
+  <path d="M577 162q3-36 32-37 27 2 37 31-22-11-40-7-12 4-29 13Z" fill="#433f42"/>
+  <g stroke="#40504d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M579 199q26-16 50 5l27 79-75 11-27-54Z" fill="#f0c65f"/>
+    <path d="m583 218-48 25M625 215l32 24M594 282l-9 49M642 281l13 49" fill="none"/>
+  </g>
+  <path d="M523 238q-24-11-31 13" fill="none" stroke="#40504d" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="593" cy="169" r="3" fill="#342f31"/>
+  <circle cx="614" cy="169" r="3" fill="#342f31"/>
+  <path d="M601 180q7 6 14 0" fill="none" stroke="#70483f" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#46504e" stroke-width="5" stroke-linejoin="round">
+    <path d="M710 282q-9-33 10-53 21-19 53-7 25 10 28 41l-8 26-75 4Z" fill="#fffaf0"/>
+    <path d="M712 238q-17-31-4-42 28 1 36 31Z" fill="#a55f4d"/>
+    <path d="M766 235q12-34 34-30 14 17-3 42Z" fill="#a55f4d"/>
+    <path d="M790 263q16 4 15 17-5 15-24 10" fill="#fffaf0"/>
+    <path d="M725 282v35M777 283v34M700 266q-19-7-19-24" fill="none"/>
+  </g>
+  <circle cx="725" cy="258" r="4" fill="#394644"/>
+  <circle cx="761" cy="257" r="4" fill="#394644"/>
+  <path d="M737 270q7 6 14 0" fill="none" stroke="#754b41" stroke-width="3" stroke-linecap="round"/>
+  <path d="M705 255q-30-10-37-29" fill="none" stroke="#d45551" stroke-width="7" stroke-linecap="round"/>
+  <path d="M671 224q-6-10 3-14 10 1 9 10l-6 7Z" fill="#5a9fb0" stroke="#40504d" stroke-width="3"/>
+  <path d="M641 305q38-27 79-7t76-1" fill="none" stroke="#f8edce" stroke-width="5" stroke-dasharray="3 15" stroke-linecap="round"/>
+  <g fill="#fff6dc" font-family="system-ui, sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="320" y="78" width="342" height="44" rx="22" fill="#fff6dc" stroke="#465b55" stroke-width="3"/>
+    <text x="491" y="107" fill="#496454" font-size="17">UNE PETITE PATTE, UNE GRANDE HISTOIRE</text>
+  </g>
+  <g fill="#e7a65e">
+    <circle cx="393" cy="333" r="7"/><circle cx="423" cy="350" r="5"/>
+    <circle cx="473" cy="333" r="7"/><circle cx="502" cy="351" r="5"/>
+  </g>
+</svg>
