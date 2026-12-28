@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Fête des Voisins à Belle-Rive</title>
+  <desc id="desc">Zoé accueille Linh à la fête de quartier, devant la boulangerie et les tables de partage.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f8d7b4"/>
+      <stop offset="1" stop-color="#f4a982"/>
+    </linearGradient>
+    <linearGradient id="ground" x2="0" y2="1">
+      <stop stop-color="#e9b77d"/>
+      <stop offset="1" stop-color="#d88768"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="26" fill="url(#sky)"/>
+  <circle cx="792" cy="86" r="44" fill="#ffe59a"/>
+  <path d="M0 247 160 177l122 70 135-93 145 93 143-75 145 75 110-53v226H0Z" fill="#e99c7b" opacity=".65"/>
+  <path d="M0 282h960v138H0Z" fill="url(#ground)"/>
+  <g stroke="#6b4c58" stroke-width="5" stroke-linejoin="round">
+    <path d="M60 155h224v140H60z" fill="#f3c58e"/>
+    <path d="M43 155 172 82l130 73Z" fill="#a95e58"/>
+    <path d="M91 195h64v100H91z" fill="#fff1d2"/>
+    <path d="M196 184h58v48h-58z" fill="#9dc5c5"/>
+    <path d="M671 165h209v130H671z" fill="#e5b478"/>
+    <path d="m649 165 126-75 127 75Z" fill="#a95e58"/>
+    <path d="M704 194h58v49h-58zM791 194h60v49h-60z" fill="#9dc5c5"/>
+  </g>
+  <g fill="#fff0d4" stroke="#6b4c58" stroke-width="4">
+    <path d="M102 154h137v18H102z"/>
+  </g>
+  <text x="171" y="168" text-anchor="middle" fill="#704a51" font-family="system-ui, sans-serif" font-size="13" font-weight="800">BOULANGERIE</text>
+  <path d="M68 174h174l-12 32H80Z" fill="#fbf0d7" stroke="#6b4c58" stroke-width="4"/>
+  <path d="M91 176h34l-7 30H83zM145 176h35l-1 30h-35zM201 176h31l-8 30h-30z" fill="#d97867"/>
+  <path d="M83 112q190-39 375 2t377-1" fill="none" stroke="#725466" stroke-width="4"/>
+  <g stroke="#725466" stroke-width="3">
+    <path d="m151 101 27 4-14 29z" fill="#f9d46a"/>
+    <path d="m228 108 28 1-15 30z" fill="#78b8aa"/>
+    <path d="m307 111 28-1-15 31z" fill="#e77764"/>
+    <path d="m391 111 28-1-14 31z" fill="#f9d46a"/>
+    <path d="m482 111 28-2-14 32z" fill="#78b8aa"/>
+    <path d="m574 109 28-1-14 32z" fill="#e77764"/>
+    <path d="m670 106 28-2-14 32z" fill="#f9d46a"/>
+    <path d="m766 103 28-2-14 32z" fill="#78b8aa"/>
+  </g>
+  <g stroke="#514553" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m372 244 22-48 21 47" fill="none"/>
+    <circle cx="393" cy="177" r="18" fill="#a85f50"/>
+    <path d="M372 220q21-20 42 0l11 59h-66z" fill="#478b83"/>
+    <path d="m376 225-31 34M410 224l31 20M383 278l-10 34M408 278l13 34" fill="none"/>
+    <path d="m520 244 22-48 21 47" fill="none"/>
+    <circle cx="542" cy="177" r="18" fill="#8d554b"/>
+    <path d="M521 220q21-20 42 0l11 59h-66z" fill="#df755d"/>
+    <path d="m525 225-29 25M559 224l29 28M532 278l-10 34M557 278l13 34" fill="none"/>
+  </g>
+  <path d="M337 316h268v16H337z" fill="#704d4b"/>
+  <path d="M355 288h234v29H355z" fill="#f5d28f" stroke="#704d4b" stroke-width="4"/>
+  <path d="M377 286q18-28 37 0M444 286q18-33 38 0M513 286q17-26 35 0" fill="#f6eee0" stroke="#704d4b" stroke-width="4"/>
+  <circle cx="396" cy="278" r="7" fill="#d87562"/>
+  <circle cx="463" cy="273" r="7" fill="#78a77b"/>
+  <circle cx="531" cy="279" r="7" fill="#e2aa52"/>
+  <g fill="#fff0d4" font-family="system-ui, sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="358" y="145" width="247" height="38" rx="19" fill="#fff0d4" stroke="#6b4c58" stroke-width="3"/>
+    <text x="481" y="171" fill="#704a51" font-size="17">FÊTE DES VOISINS</text>
+  </g>
+  <g fill="#557a58" stroke="#514553" stroke-width="4">
+    <path d="M45 301q2-48 43-59 32 12 35 59Z"/>
+    <path d="M837 302q0-51 42-63 35 17 37 63Z"/>
+  </g>
+  <g fill="#f8e9c5">
+    <circle cx="73" cy="272" r="5"/><circle cx="99" cy="284" r="5"/>
+    <circle cx="871" cy="274" r="5"/><circle cx="899" cy="286" r="5"/>
+  </g>
+</svg>

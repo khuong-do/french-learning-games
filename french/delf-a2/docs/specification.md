@@ -31,6 +31,12 @@ Both tracks follow the same six-episode story, but are completed independently. 
 
 Episode contexts and names are original. Reading questions must require understanding the text (for example, locating a time or matching a person to a plan), rather than guessing from isolated vocabulary. Writing prompts must be self-contained so Writing practice does not depend on having completed its corresponding Reading mission.
 
+### Game 02: Le mystère des trajets verts
+
+Game 02 uses a new setting and cast: the learner helps Nina prepare Port-Lumière’s “Green Journeys Day.” Four short story stages introduce practical A2 vocabulary for bicycle parts and borrowing, city directions and cycle lanes, a flat tyre and repairs, and local transport/event information. Each stage has an optional Vietnamese/English glossary and three French reading questions. A four-text reading review adds eight questions, for a 200-point maximum and a separate shareable Reading result.
+
+The independent Writing path uses self-contained prompts for the same story situations, with short response tasks, phrase hints, self-review checklists, and two final prompts of at least 60 words. The player can start either path without completing the other. The local `knowledge/Français/Leçon/Compréhension écrite/Le vélo dans la ville.docx` is used only as a thematic vocabulary reference (e.g. cycle lanes, everyday trips, and city travel); all story texts, questions, and writing samples are original. The source lesson is more advanced than A2 in places, so only common, context-supported vocabulary is selected and no source passage is reproduced.
+
 ## 3. DELF A2 coverage and exam-style review
 
 The campaign is a practice aid, not a replica of the official exam. France Éducation international describes the A2 reading test as four exercises in 30 minutes and written production as two texts of at least 60 words in 45 minutes. Task formats and topics can vary; the game uses original practice material and does not predict an exam result.

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Green Journeys Day in Port-Lumière</title>
+  <desc id="desc">Nina and Linh ride bicycles along the seaside cycle lane toward a neighbourhood event.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9e5e3"/>
+      <stop offset="1" stop-color="#f4edcc"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#5caeb4"/>
+      <stop offset="1" stop-color="#3c879f"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="26" fill="url(#sky)"/>
+  <circle cx="808" cy="76" r="42" fill="#ffda78"/>
+  <path d="M0 226q150-52 306 0t306 0q153-48 348 0v115H0Z" fill="url(#sea)"/>
+  <path d="M0 304q155-24 304 0t304 0q158-24 352 0v116H0Z" fill="#e9c997"/>
+  <g stroke="#345b65" stroke-width="5" stroke-linejoin="round">
+    <path d="M50 145h175v119H50z" fill="#f4c58b"/>
+    <path d="m37 145 100-62 101 62Z" fill="#d87861"/>
+    <path d="M78 178h46v43H78zM149 178h45v43h-45z" fill="#93c8c0"/>
+    <path d="M262 165h145v99H262z" fill="#f3d09a"/>
+    <path d="m250 165 83-50 86 50Z" fill="#e28d67"/>
+    <path d="M291 194h38v70h-38zM351 188h37v33h-37z" fill="#8bbec2"/>
+  </g>
+  <path d="M0 277q250-22 472 5t488-3" fill="none" stroke="#f8f2d9" stroke-width="9"/>
+  <path d="M0 288q250-22 472 5t488-3" fill="none" stroke="#287f79" stroke-width="5" stroke-dasharray="20 18"/>
+  <g fill="none" stroke="#294c55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="333" cy="309" r="44"/>
+    <circle cx="437" cy="309" r="44"/>
+    <path d="m333 309 38-66 37 66h-75l45-43 59 43-20-64h-26"/>
+    <circle cx="371" cy="211" r="20" fill="#c77b5e"/>
+    <path d="m359 235 44 3 19 54-45 3-27-36 37-1M361 240l-35 45M412 240l43-8M381 295l-8 50M413 294l20 48M395 239l9-21 27 3"/>
+  </g>
+  <path d="M389 236q15-9 31 4l21 49-41 9-27-40Z" fill="#e67955" stroke="#294c55" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="none" stroke="#294c55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="555" cy="309" r="44"/>
+    <circle cx="659" cy="309" r="44"/>
+    <path d="m555 309 38-66 37 66h-75l45-43 59 43-20-64h-26"/>
+    <circle cx="592" cy="211" r="20" fill="#9b5b4b"/>
+    <path d="m580 235 44 3 19 54-45 3-27-36 37-1M582 240l-35 45M633 240l43-8M602 295l-8 50M634 294l20 48M616 239l9-21 27 3"/>
+  </g>
+  <path d="M610 236q15-9 31 4l21 49-41 9-27-40Z" fill="#f2c64f" stroke="#294c55" stroke-width="5" stroke-linejoin="round"/>
+  <g stroke="#345b65" stroke-width="4">
+    <path d="M746 147h137v121H746z" fill="#fff3d4"/>
+    <path d="M746 147h137v31H746z" fill="#df765b"/>
+  </g>
+  <text x="814" y="168" text-anchor="middle" fill="#fffaf0" font-family="system-ui, sans-serif" font-size="13" font-weight="800">JOURNÉE VERTE</text>
+  <g fill="#557b5c" stroke="#345b65" stroke-width="4">
+    <path d="M694 274q0-43 32-52 34 8 34 52Z"/>
+    <path d="M888 284q0-50 35-58 31 9 32 58Z"/>
+  </g>
+  <g fill="#8ec36e">
+    <circle cx="718" cy="245" r="8"/><circle cx="744" cy="260" r="7"/>
+    <circle cx="912" cy="248" r="8"/><circle cx="938" cy="264" r="7"/>
+  </g>
+  <g fill="#fff2d6" font-family="system-ui, sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="313" y="96" width="340" height="43" rx="21" fill="#fff2d6" stroke="#345b65" stroke-width="3"/>
+    <text x="483" y="124" fill="#315966" font-size="17">GREEN JOURNEYS · PORT-LUMIÈRE</text>
+  </g>
+  <g fill="none" stroke="#fff1cf" stroke-width="5" stroke-linecap="round">
+    <path d="M478 189v-17m-11 8h22M690 106v-17m-11 8h22"/>
+    <path d="M226 301h34m-17-17v34M780 326h34m-17-17v34"/>
+  </g>
+</svg>
